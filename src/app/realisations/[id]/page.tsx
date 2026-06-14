@@ -258,10 +258,7 @@ export default function AnnonceDetailPage() {
           </div>
 
           {/* Specs Grid */}
-          <div style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(5, 1fr)",
-            gap: "1.5rem",
+          <div className="grid-5" style={{
             padding: "2rem",
             background: "#fafafa",
             borderRadius: "8px",
@@ -293,7 +290,7 @@ export default function AnnonceDetailPage() {
           </div>
 
           {/* Double Carousels (Split Photos) */}
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "3rem", marginBottom: "4rem" }}>
+          <div className="grid-2" style={{ marginBottom: "4rem" }}>
             <div>
               <h3 style={{ fontFamily: "var(--font-outfit)", fontSize: "1.4rem", color: "#09090b", marginBottom: "1.2rem" }}>
                 Photos Extérieures (Studio Garage)

@@ -136,6 +136,17 @@
   color: var(--fg-tertiary);
 }
 
+.legalLink {
+  color: var(--fg-tertiary);
+  transition: var(--transition-smooth);
+  text-decoration: underline;
+  margin-left: 0.3rem;
+}
+
+.legalLink:hover {
+  color: var(--accent-gold);
+}
+
 /* Responsive design */
 @media (max-width: 992px) {
   .grid {

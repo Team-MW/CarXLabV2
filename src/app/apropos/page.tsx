@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar/Navbar";
 import Footer from "@/components/Footer/Footer";
 import FAQ from "@/components/FAQ/FAQ";
+import styles from "./Apropos.module.css";
 
 export default function AproposPage() {
   const pillars = [
@@ -60,7 +61,7 @@ export default function AproposPage() {
 
           <div style={{ display: "flex", flexDirection: "column", gap: "4rem", maxWidth: "900px", margin: "0 auto" }}>
             {/* Story */}
-            <div style={{ textAlign: "center", fontSize: "1.15rem", lineHeight: "1.8", color: "#27272a", fontFamily: "var(--font-inter)", fontWeight: 300 }}>
+            <div className={styles.storyText}>
               <p style={{ marginBottom: "1.5rem" }}>
                 <strong>CarXLab</strong> est votre partenaire de confiance pour l&apos;achat, la revente et la recherche de véhicules 
                 d&apos;occasion et de prestige à <strong>Launaguet</strong>. Situés à seulement 15 minutes de <strong>Toulouse</strong>, 
@@ -74,22 +75,13 @@ export default function AproposPage() {
             </div>
 
             {/* Stats grid */}
-            <div style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(4, 1fr)",
-              gap: "1.5rem",
-              padding: "2rem",
-              backgroundColor: "#fafafa",
-              borderRadius: "8px",
-              border: "1px solid rgba(9, 9, 11, 0.05)",
-              textAlign: "center"
-            }}>
+            <div className={`grid-4 ${styles.statsContainer}`}>
               {stats.map((stat, index) => (
                 <div key={index}>
-                  <div style={{ fontFamily: "var(--font-outfit)", fontSize: "2.5rem", fontWeight: "800", color: "var(--accent-gold)", marginBottom: "0.2rem" }}>
+                  <div className={styles.statValue}>
                     {stat.value}
                   </div>
-                  <div style={{ fontFamily: "var(--font-inter)", fontSize: "0.85rem", color: "#71717a", textTransform: "uppercase", letterSpacing: "0.05em" }}>
+                  <div className={styles.statLabel}>
                     {stat.label}
                   </div>
                 </div>
@@ -100,40 +92,21 @@ export default function AproposPage() {
 
             {/* Pillars Section */}
             <div>
-              <h2 style={{ fontFamily: "var(--font-outfit)", color: "#09090b", fontSize: "1.8rem", textAlign: "center", marginBottom: "2.5rem" }}>
+              <h2 className={styles.pillarsTitle}>
                 Nos Engagements
               </h2>
 
-              <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
+              <div className={styles.pillarsList}>
                 {pillars.map((pillar, index) => (
-                  <div
-                    key={index}
-                    style={{
-                      display: "flex",
-                      gap: "2rem",
-                      padding: "2rem",
-                      borderRadius: "6px",
-                      border: "1px solid rgba(9, 9, 11, 0.06)",
-                      backgroundColor: "#ffffff",
-                    }}
-                  >
-                    <span
-                      style={{
-                        fontFamily: "var(--font-outfit)",
-                        fontSize: "2.2rem",
-                        fontWeight: "800",
-                        color: "var(--accent-gold)",
-                        lineHeight: 1,
-                        opacity: 0.8,
-                      }}
-                    >
+                  <div key={index} className={styles.pillarCard}>
+                    <span className={styles.pillarNum}>
                       {pillar.num}
                     </span>
-                    <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
-                      <h3 style={{ fontFamily: "var(--font-outfit)", color: "#09090b", fontSize: "1.25rem", margin: 0 }}>
+                    <div className={styles.pillarContent}>
+                      <h3 className={styles.pillarTitleText}>
                         {pillar.title}
                       </h3>
-                      <p style={{ color: "#52525b", fontSize: "0.95rem", lineHeight: "1.6", margin: 0, fontFamily: "var(--font-inter)" }}>
+                      <p className={styles.pillarDesc}>
                         {pillar.desc}
                       </p>
                     </div>

@@ -58,7 +58,7 @@ export default function Navbar() {
             Prestations
           </Link>
           <Link href="/realisations" className={styles.navLink}>
-            Showroom
+            Vente
           </Link>
           <Link href="/apropos" className={styles.navLink}>
             À propos
@@ -98,7 +98,7 @@ export default function Navbar() {
             Prestations
           </Link>
           <Link href="/realisations" className={styles.mobileNavLink} onClick={closeMenu}>
-            Showroom
+            Vente
           </Link>
           <Link href="/apropos" className={styles.mobileNavLink} onClick={closeMenu}>
             À propos

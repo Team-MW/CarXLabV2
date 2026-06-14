@@ -55,7 +55,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/realisations" className={styles.link}>
-                  Showroom
+                  Vente
                 </Link>
               </li>
               <li>
@@ -121,7 +121,10 @@ export default function Footer() {
         {/* Bottom Row */}
         <div className={styles.bottomRow}>
           <p className={styles.copyright}>
-            &copy; {currentYear} CarXlab. Tous droits réservés.
+            &copy; {currentYear} CarXlab. Tous droits réservés. &bull;{" "}
+            <Link href="/mentions-legales" className={styles.legalLink}>
+              Mentions Légales
+            </Link>
           </p>
           <p className={styles.credits}>
             Conçu par <span className="gold-gradient-text" style={{ fontWeight: 600 }}>MWCREA</span>

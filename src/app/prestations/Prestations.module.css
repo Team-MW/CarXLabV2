@@ -1,0 +1,174 @@
+.detailsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+  margin-top: 2rem;
+}
+
+.detailCard {
+  border: 1px solid rgba(9, 9, 11, 0.06);
+  border-radius: 8px;
+  padding: 2.5rem 3rem;
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.01);
+  transition: var(--transition-smooth);
+}
+
+.detailCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.02);
+  border-color: rgba(229, 193, 66, 0.15);
+}
+
+.cardTitle {
+  font-family: var(--font-outfit), sans-serif;
+  color: #09090b;
+  font-size: 1.7rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.cardDesc {
+  color: #52525b;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  font-family: var(--font-inter), sans-serif;
+  font-weight: 400;
+}
+
+.bulletTitle {
+  font-family: var(--font-outfit), sans-serif;
+  color: #09090b;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1.2rem;
+  font-weight: 600;
+}
+
+.bulletList {
+  list-style: none;
+  margin-bottom: 2rem;
+}
+
+.bulletItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  font-size: 0.95rem;
+  color: #3f3f46;
+  font-family: var(--font-inter), sans-serif;
+  line-height: 1.4;
+}
+
+.bulletDot {
+  width: 6px;
+  height: 6px;
+  background-color: var(--accent-gold);
+  border-radius: 50%;
+  margin-top: 0.5rem;
+  flex-shrink: 0;
+}
+
+/* Timeline/How it works */
+.timelineSection {
+  padding: 1rem 0;
+}
+
+.timelineHeader {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.timelineIntro {
+  max-width: 600px;
+  margin: 1rem auto 0 auto;
+  color: #52525b;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.stepCard {
+  position: relative;
+  padding: 1.8rem 1.5rem 1.5rem 1.5rem;
+  border-radius: 6px;
+  border: 1px solid rgba(9, 9, 11, 0.05);
+  background-color: #fafafa;
+  transition: var(--transition-smooth);
+}
+
+.stepCard:hover {
+  border-color: rgba(229, 193, 66, 0.15);
+  background-color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.01);
+}
+
+.stepNum {
+  position: absolute;
+  top: -1.5rem;
+  left: 1.5rem;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: var(--accent-gold-gradient);
+  color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  box-shadow: 0 4px 15px rgba(229, 193, 66, 0.25);
+}
+
+.stepTitle {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 1.2rem;
+  color: #09090b;
+  margin-top: 1.5rem;
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+}
+
+.stepDesc {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.9rem;
+  color: #52525b;
+  line-height: 1.6;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .detailCard {
+    padding: 2rem;
+  }
+
+  .cardTitle {
+    font-size: 1.45rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .detailCard {
+    padding: 1.5rem;
+  }
+
+  .cardTitle {
+    font-size: 1.3rem;
+  }
+
+  .cardDesc {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .timelineHeader {
+    margin-bottom: 3rem;
+  }
+  
+  .stepCard {
+    padding-top: 2rem;
+  }
+}

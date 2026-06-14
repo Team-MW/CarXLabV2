@@ -8,7 +8,7 @@ export default function Hero() {
       {/* Background Image Container */}
       <div className={styles.bgContainer}>
         <Image
-          src="/showroom-bg.png"
+          src="/hero-bg-custom.png"
           alt="Prestige car dealership showroom"
           fill
           priority
@@ -20,9 +20,12 @@ export default function Hero() {
       {/* Hero Content */}
       <div className={styles.contentContainer}>
         <div className={styles.mainContent}>
+          <div className={styles.badgeContainer}>
+            <span className={styles.badgeText}>Prestige & Performance à Toulouse</span>
+          </div>
+
           <h1 className={styles.title}>
-            Achat & Revente de <br />
-            <span className="gold-gradient-text">Véhicules d&apos;Exception</span>
+            Achat & Revente de <span className="gold-gradient-text">Véhicules d&apos;Exception</span>
           </h1>
 
           <p className={styles.subtitle}>
@@ -37,39 +40,6 @@ export default function Hero() {
             <Link href="/contact" className={styles.secondaryBtn}>
               Nous contacter
             </Link>
-          </div>
-        </div>
-
-        {/* Feature Highlights Grid */}
-        <div className={styles.highlightsGrid}>
-          <div className={styles.highlightCard}>
-            <div className={styles.cardHeader}>
-              <span className={styles.cardNum}>01</span>
-              <h3 className={styles.cardTitle}>Sélection Locale</h3>
-            </div>
-            <p className={styles.cardText}>
-              Nous chinons et inspectons rigoureusement les plus belles occasions de la Haute-Garonne.
-            </p>
-          </div>
-
-          <div className={styles.highlightCard}>
-            <div className={styles.cardHeader}>
-              <span className={styles.cardNum}>02</span>
-              <h3 className={styles.cardTitle}>Proximité Toulouse</h3>
-            </div>
-            <p className={styles.cardText}>
-              Notre showroom est situé à Launaguet, à seulement 15 minutes du centre-ville toulousain.
-            </p>
-          </div>
-
-          <div className={styles.highlightCard}>
-            <div className={styles.cardHeader}>
-              <span className={styles.cardNum}>03</span>
-              <h3 className={styles.cardTitle}>Achat & Vente</h3>
-            </div>
-            <p className={styles.cardText}>
-              Rachat cash immédiat ou dépôt-vente clé en main pour valoriser au mieux votre véhicule.
-            </p>
           </div>
         </div>
       </div>

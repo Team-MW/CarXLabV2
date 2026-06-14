@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar/Navbar";
 import Footer from "@/components/Footer/Footer";
 import FAQ from "@/components/FAQ/FAQ";
 import Link from "next/link";
+import styles from "./Prestations.module.css";
 
 export default function PrestationsPage() {
   const details = [
@@ -104,59 +105,30 @@ export default function PrestationsPage() {
           <div className="subpage-header">
             <span className="subpage-subtitle">Nos Services</span>
             <h1 className="subpage-title">Nos Prestations Automobiles</h1>
-            <p style={{ maxWidth: "600px", margin: "1rem auto 0 auto", color: "#52525b", fontSize: "1.1rem", fontFamily: "var(--font-inter)", lineHeight: "1.6" }}>
+            <p className={styles.timelineIntro} style={{ fontSize: "1.1rem" }}>
               Découvrez nos solutions clés en main d&apos;accompagnement à Launaguet pour concrétiser votre projet d&apos;achat ou de revente.
             </p>
           </div>
 
           {/* Details list */}
-          <div style={{ display: "flex", flexDirection: "column", gap: "3.5rem", marginTop: "2rem" }}>
+          <div className={styles.detailsContainer}>
             {details.map((item, index) => (
-              <div
-                key={index}
-                style={{
-                  border: "1px solid rgba(9, 9, 11, 0.06)",
-                  borderRadius: "8px",
-                  padding: "2.5rem 3rem",
-                  backgroundColor: "#ffffff",
-                  boxShadow: "0 10px 30px rgba(0,0,0,0.01)",
-                }}
-              >
-                <h2 style={{ fontFamily: "var(--font-outfit)", color: "#09090b", fontSize: "1.7rem", marginBottom: "1rem" }}>
+              <div key={index} className={styles.detailCard}>
+                <h2 className={styles.cardTitle}>
                   {item.title}
                 </h2>
-                <p style={{ color: "#52525b", fontSize: "1.02rem", lineHeight: "1.6", marginBottom: "2rem", fontFamily: "var(--font-inter)" }}>
+                <p className={styles.cardDesc}>
                   {item.desc}
                 </p>
 
-                <h3 style={{ fontFamily: "var(--font-outfit)", color: "#09090b", fontSize: "1rem", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: "1.2rem" }}>
+                <h3 className={styles.bulletTitle}>
                   Avantages inclus :
                 </h3>
 
-                <ul style={{ listStyle: "none", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem 2rem", marginBottom: "2rem" }}>
+                <ul className="grid-2" style={{ listStyle: "none", gap: "1rem 2rem", marginBottom: "2rem" }}>
                   {item.features.map((feature, idx) => (
-                    <li
-                      key={idx}
-                      style={{
-                        display: "flex",
-                        alignItems: "flex-start",
-                        gap: "0.8rem",
-                        fontSize: "0.95rem",
-                        color: "#3f3f46",
-                        fontFamily: "var(--font-inter)",
-                        lineHeight: "1.4",
-                      }}
-                    >
-                      <span
-                        style={{
-                          width: "6px",
-                          height: "6px",
-                          backgroundColor: "var(--accent-gold)",
-                          borderRadius: "50%",
-                          marginTop: "0.5rem",
-                          flexShrink: 0,
-                        }}
-                      ></span>
+                    <li key={idx} className={styles.bulletItem}>
+                      <span className={styles.bulletDot}></span>
                       {feature}
                     </li>
                   ))}
@@ -172,39 +144,23 @@ export default function PrestationsPage() {
           <hr style={{ border: 0, borderTop: "1px solid rgba(9, 9, 11, 0.08)", margin: "5rem 0" }} />
 
           {/* Timeline Section */}
-          <div style={{ padding: "1rem 0" }}>
-            <div style={{ textAlign: "center", marginBottom: "4rem" }}>
+          <div className={styles.timelineSection}>
+            <div className={styles.timelineHeader}>
               <span className="subpage-subtitle">Sourcing & Recherche</span>
               <h2 style={{ fontFamily: "var(--font-outfit)", fontSize: "2.2rem", fontWeight: "800", color: "#09090b" }}>Comment ça marche ?</h2>
-              <p style={{ maxWidth: "600px", margin: "1rem auto 0 auto", color: "#52525b", fontFamily: "var(--font-inter)", fontSize: "1rem" }}>
+              <p className={styles.timelineIntro}>
                 Découvrez les 4 étapes clés de notre processus de recherche personnalisée pour acquérir votre véhicule idéal.
               </p>
             </div>
 
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "2rem" }}>
+            <div className="grid-4">
               {steps.map((step, idx) => (
-                <div key={idx} style={{ position: "relative", padding: "1.5rem", borderRadius: "6px", border: "1px solid rgba(9, 9, 11, 0.05)", backgroundColor: "#fafafa" }}>
-                  <div style={{
-                    position: "absolute",
-                    top: "-1.5rem",
-                    left: "1.5rem",
-                    width: "3rem",
-                    height: "3rem",
-                    borderRadius: "50%",
-                    background: "var(--accent-gold-gradient)",
-                    color: "#000000",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    fontFamily: "var(--font-outfit)",
-                    fontSize: "1.3rem",
-                    fontWeight: "800",
-                    boxShadow: "0 4px 15px rgba(229, 193, 66, 0.25)"
-                  }}>
+                <div key={idx} className={styles.stepCard}>
+                  <div className={styles.stepNum}>
                     {step.num}
                   </div>
-                  <h3 style={{ fontFamily: "var(--font-outfit)", fontSize: "1.2rem", color: "#09090b", marginTop: "1.5rem", marginBottom: "0.8rem" }}>{step.title}</h3>
-                  <p style={{ fontFamily: "var(--font-inter)", fontSize: "0.9rem", color: "#52525b", lineHeight: "1.6" }}>{step.desc}</p>
+                  <h3 className={styles.stepTitle}>{step.title}</h3>
+                  <p className={styles.stepDesc}>{step.desc}</p>
                 </div>
               ))}
             </div>

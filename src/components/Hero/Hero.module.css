@@ -23,6 +23,7 @@
   object-fit: cover;
   object-position: center;
   transition: transform 10s ease;
+  opacity: 0.95;
 }
 
 .hero:hover .bgImage {
@@ -36,8 +37,8 @@
   right: 0;
   bottom: 0;
   background: 
-    linear-gradient(to right, rgba(8, 8, 9, 0.95) 25%, rgba(8, 8, 9, 0.5) 60%, rgba(8, 8, 9, 0.8) 100%),
-    linear-gradient(to bottom, rgba(8, 8, 9, 0.6) 0%, transparent 35%, rgba(8, 8, 9, 0.95) 85%, var(--bg-primary) 100%);
+    linear-gradient(to right, rgba(8, 8, 9, 0.75) 25%, rgba(8, 8, 9, 0.3) 60%, rgba(8, 8, 9, 0.6) 100%),
+    linear-gradient(to bottom, rgba(8, 8, 9, 0.4) 0%, transparent 35%, rgba(8, 8, 9, 0.8) 85%, var(--bg-primary) 100%);
   z-index: 2;
 }
 
@@ -91,6 +92,7 @@
   line-height: 1.1;
   letter-spacing: -0.02em;
   color: var(--fg-primary);
+  max-width: 650px;
 }
 
 .subtitle {
@@ -98,7 +100,7 @@
   font-size: 1.15rem;
   font-weight: 300;
   line-height: 1.6;
-  color: var(--fg-secondary);
+  color: #ffffff;
   max-width: 600px;
 }
 
@@ -213,6 +215,7 @@
     opacity: 0;
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -224,49 +227,74 @@
   .title {
     font-size: 3.2rem;
   }
-  
-  .highlightsGrid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1rem;
-  }
-  
-  .highlightCard {
-    padding: 1.3rem;
-  }
 }
 
 @media (max-width: 768px) {
   .hero {
     padding-top: 7rem;
     padding-bottom: 4rem;
-    min-height: auto;
+    min-height: 85vh; /* Keep hero tall and immersive */
   }
-  
+
   .overlay {
-    background: 
-      linear-gradient(to bottom, rgba(8, 8, 9, 0.8) 0%, rgba(8, 8, 9, 0.95) 60%, var(--bg-primary) 100%);
+    background:
+      linear-gradient(to bottom, rgba(8, 8, 9, 0.5) 0%, rgba(8, 8, 9, 0.25) 45%, rgba(8, 8, 9, 0.6) 80%, var(--bg-primary) 100%);
   }
 
   .mainContent {
-    margin-top: 3rem;
-    margin-bottom: 3rem;
+    margin-top: 2rem;
+    margin-bottom: auto;
+    background: rgba(8, 8, 9, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 2rem 1.5rem;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
   }
 
   .title {
-    font-size: 2.6rem;
+    font-size: 2.5rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+
+  .subtitle {
+    font-size: 1.05rem;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  }
+}
+
+@media (max-width: 580px) {
+  .ctaGroup {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 0.8rem;
+  }
+
+  .primaryBtn,
+  .secondaryBtn {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 80vh;
+  }
+  
+  .mainContent {
+    margin-top: 1rem;
+    padding: 1.8rem 1.2rem;
+  }
+  
+  .title {
+    font-size: 2.1rem;
   }
   
   .subtitle {
-    font-size: 1.05rem;
-  }
-
-  .highlightsGrid {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-    padding-top: 1rem;
-  }
-  
-  .highlightCard {
-    padding: 1.5rem;
+    font-size: 0.95rem;
   }
 }
