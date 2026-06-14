@@ -1,0 +1,212 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 1.5rem 0;
+  background-color: transparent;
+  border-bottom: 1px solid transparent;
+  transition: var(--transition-smooth);
+}
+
+.scrolled {
+  padding: 0.9rem 0;
+  background-color: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-bottom: 1px solid var(--glass-border);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+.logoContainer:hover {
+  transform: scale(1.02);
+}
+
+.logo {
+  object-fit: contain;
+}
+
+/* Desktop Navigation */
+.desktopNav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navLink {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--fg-secondary);
+  transition: var(--transition-smooth);
+  position: relative;
+  padding: 0.5rem 0;
+}
+
+.navLink::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: var(--accent-gold-gradient);
+  transition: var(--transition-smooth);
+  transform: translateX(-50%);
+}
+
+.navLink:hover {
+  color: var(--fg-primary);
+}
+
+.navLink:hover::after {
+  width: 80%;
+}
+
+/* CTA Button */
+.ctaButton {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-gold);
+  border: 1px solid var(--border-gold);
+  padding: 0.7rem 1.4rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  background-color: transparent;
+  display: inline-block;
+}
+
+.ctaButton:hover {
+  color: var(--bg-primary);
+  background: var(--accent-gold-gradient);
+  border-color: transparent;
+  box-shadow: 0 0 20px var(--accent-gold-glow-strong);
+  transform: translateY(-1px);
+}
+
+.ctaButton:active {
+  transform: translateY(0);
+}
+
+/* Hamburger Menu Button */
+.menuButton {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 110;
+}
+
+.hamburgerLine {
+  width: 100%;
+  height: 2px;
+  background-color: var(--fg-primary);
+  transition: var(--transition-smooth);
+  transform-origin: left center;
+}
+
+.menuButtonActive .hamburgerLine:nth-child(1) {
+  transform: rotate(45deg) translate(2px, -1px);
+  background-color: var(--accent-gold);
+}
+
+.menuButtonActive .hamburgerLine:nth-child(2) {
+  width: 0%;
+  opacity: 0;
+}
+
+.menuButtonActive .hamburgerLine:nth-child(3) {
+  transform: rotate(-45deg) translate(2px, 1px);
+  background-color: var(--accent-gold);
+}
+
+/* Mobile Menu */
+.mobileMenu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 300px;
+  height: 100vh;
+  background-color: var(--bg-secondary);
+  border-left: 1px solid var(--border-color);
+  padding: 8rem 2rem 2rem 2rem;
+  z-index: 90;
+  transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.mobileMenuActive {
+  right: 0;
+}
+
+.mobileNav {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+
+.mobileNavLink {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--fg-secondary);
+  transition: var(--transition-smooth);
+}
+
+.mobileNavLink:hover {
+  color: var(--accent-gold);
+  padding-left: 5px;
+}
+
+.mobileCta {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 900px) {
+  .desktopNav {
+    display: none;
+  }
+  
+  .desktopCta {
+    display: none;
+  }
+  
+  .menuButton {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .mobileMenu {
+    width: 100%;
+  }
+}

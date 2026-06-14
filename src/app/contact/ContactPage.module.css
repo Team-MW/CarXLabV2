@@ -1,0 +1,434 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 4rem;
+  margin-top: 2rem;
+}
+
+.infoCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.colTitle {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #09090b;
+  margin-bottom: 1rem;
+}
+
+.infoIntro {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #52525b;
+  margin-bottom: 2.5rem;
+}
+
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+
+.infoItem {
+  display: flex;
+  gap: 1.2rem;
+  align-items: flex-start;
+}
+
+.infoIconContainer {
+  width: 44px;
+  height: 44px;
+  background-color: #f4f4f5;
+  border: 1px solid rgba(9, 9, 11, 0.06);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b8860b;
+  flex-shrink: 0;
+}
+
+.infoIcon {
+  width: 22px;
+  height: 22px;
+}
+
+.infoText h4 {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #09090b;
+  margin-bottom: 0.2rem;
+}
+
+.infoText p {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.95rem;
+  color: #71717a;
+  line-height: 1.4;
+}
+
+/* Form Col styling */
+.formCol {
+  background-color: #ffffff;
+  border: 1px solid rgba(9, 9, 11, 0.08);
+  border-radius: 6px;
+  padding: 2.8rem;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.01);
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.formGroup label {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #09090b;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.95rem;
+  color: #09090b;
+  background-color: #fcfcfc;
+  border: 1px solid rgba(9, 9, 11, 0.12);
+  border-radius: 4px;
+  padding: 0.8rem 1rem;
+  transition: var(--transition-smooth);
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: var(--accent-gold);
+  background-color: #ffffff;
+  box-shadow: 0 0 10px rgba(229, 193, 66, 0.12);
+}
+
+.submitBtn {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  background-color: #09090b;
+  border: 1px solid #09090b;
+  padding: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  margin-top: 0.5rem;
+}
+
+.submitBtn:hover {
+  background: var(--accent-gold-gradient);
+  color: #000000;
+  border-color: transparent;
+  box-shadow: 0 5px 20px var(--accent-gold-glow-strong);
+  transform: translateY(-2px);
+}
+
+.submitBtn:active {
+  transform: translateY(0);
+}
+
+.successMessage {
+  background-color: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 4px;
+  padding: 1rem;
+  color: #065f46;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-top: 0.5rem;
+  text-align: center;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 580px) {
+  .formRow {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+  
+  .formCol {
+    padding: 1.8rem;
+  }
+}
+
+/* Simulated Map Styling */
+.mapSection {
+  margin-top: 4rem;
+}
+
+.mapHeader {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.mapTitle {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #09090b;
+  margin-bottom: 0.8rem;
+}
+
+.mapDesc {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #52525b;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.mapContainer {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.simulatedMap {
+  position: relative;
+  height: 350px;
+  background-color: #18181b;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.mapGridLines {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.mapRoad1 {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 55%;
+  width: 40px;
+  background-color: #27272a;
+  transform: rotate(-15deg);
+  border-left: 2px dashed rgba(255, 255, 255, 0.1);
+  border-right: 2px dashed rgba(255, 255, 255, 0.1);
+}
+
+.mapRoad2 {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 45%;
+  height: 30px;
+  background-color: #27272a;
+  transform: rotate(5deg);
+  border-top: 1px dashed rgba(255, 255, 255, 0.08);
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+}
+
+.mapRiver {
+  position: absolute;
+  left: -20%;
+  right: 0;
+  top: 75%;
+  height: 50px;
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+  transform: rotate(-5deg);
+  opacity: 0.5;
+}
+
+.cityMarker {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cityName {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: #71717a;
+}
+
+.showroomMarker {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+.markerRadar {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--accent-gold);
+  background-color: rgba(229, 193, 66, 0.15);
+  animation: pulseRadar 2s infinite ease-out;
+}
+
+@keyframes pulseRadar {
+  0% {
+    transform: scale(0.5);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+.markerPin {
+  position: relative;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #000000;
+  border: 3px solid var(--accent-gold);
+  box-shadow: 0 0 10px var(--accent-gold);
+  z-index: 2;
+}
+
+.markerLabel {
+  position: absolute;
+  top: 25px;
+  background-color: rgba(9, 9, 11, 0.95);
+  border: 1px solid var(--accent-gold);
+  border-radius: 4px;
+  padding: 0.6rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 160px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.markerName {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+}
+
+.markerAddress {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.7rem;
+  color: #a1a1aa;
+  margin-top: 0.1rem;
+}
+
+.gpsBadge {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background-color: rgba(9, 9, 11, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.75rem;
+  color: #71717a;
+}
+
+.mapInstructions {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.mapInstructions h3 {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #09090b;
+}
+
+.mapInstructions ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.mapInstructions li {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.95rem;
+  color: #52525b;
+  line-height: 1.5;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.mapInstructions li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--accent-gold);
+  font-weight: bold;
+}
+
+@media (max-width: 900px) {
+  .mapContainer {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
